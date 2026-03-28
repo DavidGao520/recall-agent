@@ -53,4 +53,4 @@ test/
 
 ## 分工
 - **David**: Photon iMessage pipeline (index.ts + tests)
-- **队友**: MiniMax AI integration (ai-stub.ts → ai.ts) + TRAE IDE
+- **Anthony**: MiniMax AI integration (ai-stub.ts → ai.ts) + TRAE IDE
